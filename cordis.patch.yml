@@ -1,0 +1,3 @@
+- insert:
+    - id: teambition-mcp
+      name: '@local/teambition-mcp'

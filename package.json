@@ -1,0 +1,41 @@
+{
+  "name": "@local/teambition-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Connects DeepSeek Harness to Teambition's remote MCP server with OAuth dynamic client registration and on-demand project and task tools.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "mcp",
+    "teambition",
+    "oauth",
+    "dcr"
+  ],
+  "license": "UNLICENSED",
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && npm test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

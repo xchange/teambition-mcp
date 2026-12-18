@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Teambition MCP",
+    "description": "接入 Teambition 业务 MCP：自动发现 OAuth 与动态客户端注册端点，在插件页连接账号，并按需加载项目和任务工具。"
+  }
+}

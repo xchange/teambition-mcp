@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Teambition MCP",
+    "description": "Connect DeepSeek Harness to Teambition's business MCP server with OAuth dynamic client registration, an account section on the Plugins page, and on-demand project and task tools."
+  }
+}
